@@ -27,6 +27,25 @@ window (1–15 December 2026).
   real SOL balance and SPL / Token-2022 token accounts straight from Solana
   mainnet and lists them next to the watchlist.
 
+## Screenshots
+
+![The long-tail board — live CoinGecko data, smallest market cap first](docs/screenshots/01-board.png)
+
+*The board on load: 200+ Solana-ecosystem tokens under a $250M reported market cap,
+sorted smallest-first, with live prices, 24h/7d changes and 7-day sparklines —
+plus the trending-searches strip above it.*
+
+![Token detail view](docs/screenshots/02-token-detail.png)
+
+*Tap any row for the detail view: a big 7-day chart, market cap, 24h volume and
+change, a one-tap watchlist add, and a link back to the token on CoinGecko.*
+
+![The sealed watchlist](docs/screenshots/03-watchlist.png)
+
+*The watchlist stays sealed until its owner connects a Solana wallet and signs
+one message — no transaction, no fees. Once unlocked it sits next to the wallet's
+live onchain panel (SOL balance and token accounts read from mainnet).*
+
 ## How CoinGecko is used
 
 CoinGecko's API is the app's data core. All calls are client-side, against the
